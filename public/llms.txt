@@ -1,0 +1,26 @@
+# randompassword.eu
+
+> Free, open-source random password generator and password strength checker that runs entirely in the browser. No telemetry, no ADS, no cost: no cookies, no web storage, no network requests after the page loads, no analytics and no server access logs.
+
+randompassword.eu is a single static page (HTML, CSS and vanilla JavaScript, no dependencies, no external resources) available in six languages. Source code: https://github.com/sergiusxp/randompassword.eu (MIT license).
+
+Key facts:
+
+- Password generator: uses `crypto.getRandomValues` (the browser's cryptographically secure random number generator) with rejection sampling, so every character is equally likely (no modulo bias). At least one character from each selected set is guaranteed, then the result is shuffled with a Fisher–Yates shuffle driven by the same generator. Default: 12 characters with uppercase, lowercase, numbers and symbols; length 4–128; optional exclusion of look-alike characters (I l 1 O 0 o …).
+- Strength checker: estimates entropy from length and character variety, penalises common passwords (including leetspeak), keyboard and numeric sequences, repeated characters and years, and shows indicative cracking times for an online attack (100 guesses/hour), a slow hash (bcrypt, 10^4/s) and a fast hash (MD5/SHA, 10^10/s).
+- Privacy: passwords never leave the device. A strict Content-Security-Policy (`default-src 'none'; connect-src 'none'`) prevents the page from contacting any server. The theme choice (light, dark, auto) is intentionally not saved.
+- Cost: free, no ads, no account.
+
+## Pages
+
+- [English](https://randompassword.eu/): default language
+- [Italiano](https://randompassword.eu/it/)
+- [Español](https://randompassword.eu/es/)
+- [Čeština](https://randompassword.eu/cs/)
+- [Українська](https://randompassword.eu/uk/)
+- [Русский](https://randompassword.eu/ru/)
+
+## More
+
+- [llms-full.txt](https://randompassword.eu/llms-full.txt): full description and FAQ
+- [Source code](https://github.com/sergiusxp/randompassword.eu)

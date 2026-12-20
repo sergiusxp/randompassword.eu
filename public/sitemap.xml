@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://randompassword.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+  <url>
+    <loc>https://randompassword.eu/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+  <url>
+    <loc>https://randompassword.eu/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+  <url>
+    <loc>https://randompassword.eu/cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+  <url>
+    <loc>https://randompassword.eu/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+  <url>
+    <loc>https://randompassword.eu/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://randompassword.eu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://randompassword.eu/it/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://randompassword.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://randompassword.eu/cs/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://randompassword.eu/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://randompassword.eu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://randompassword.eu/"/>
+  </url>
+</urlset>
